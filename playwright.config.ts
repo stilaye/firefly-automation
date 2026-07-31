@@ -57,5 +57,15 @@ export default defineConfig({
         baseURL: 'https://www.merlin.net',
       },
     },
+
+    /* Heartflow — public marketing site + clinical portal unauthenticated surface */
+    {
+      name: 'heartflow',
+      testMatch: /heartflow\/.*/,
+      use: {
+        ...devices['Desktop Chrome'],
+        baseURL: 'https://www.heartflow.com',
+      },
+    },
   ],
 });
